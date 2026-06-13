@@ -1,0 +1,10 @@
+title       = "ss64"
+baseURL     = "https://ss64-cli.tamnd.com/"
+description = "Look up command-line command reference"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/ss64-cli"
